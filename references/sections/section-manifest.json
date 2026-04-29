@@ -1,0 +1,1848 @@
+{
+  "homepage": [
+    {
+      "file": "homepage-s00.png",
+      "page": "homepage",
+      "index": 0,
+      "height": 1345,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Stop digging for context.Get back to closing deals.Stop triaging tickets.Get bac"
+      ]
+    },
+    {
+      "file": "homepage-s01.png",
+      "page": "homepage",
+      "index": 1,
+      "height": 368,
+      "bg_class": "light-gray",
+      "bg_rgb": [
+        255,
+        252,
+        217
+      ],
+      "headings": []
+    },
+    {
+      "file": "homepage-s02.png",
+      "page": "homepage",
+      "index": 2,
+      "height": 336,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "MadeMade forfor everyevery teamteam"
+      ]
+    },
+    {
+      "file": "homepage-s03.png",
+      "page": "homepage",
+      "index": 3,
+      "height": 521,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Sales teams",
+        "Support teams",
+        "Operations teams"
+      ]
+    },
+    {
+      "file": "homepage-s04.png",
+      "page": "homepage",
+      "index": 4,
+      "height": 304,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Real world results. Unreal value."
+      ]
+    },
+    {
+      "file": "homepage-s05.png",
+      "page": "homepage",
+      "index": 5,
+      "height": 163,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "40%",
+        "25%"
+      ]
+    },
+    {
+      "file": "homepage-s06.png",
+      "page": "homepage",
+      "index": 6,
+      "height": 136,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s07.png",
+      "page": "homepage",
+      "index": 7,
+      "height": 340,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s08.png",
+      "page": "homepage",
+      "index": 8,
+      "height": 626,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s09.png",
+      "page": "homepage",
+      "index": 9,
+      "height": 339,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s10.png",
+      "page": "homepage",
+      "index": 10,
+      "height": 587,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s11.png",
+      "page": "homepage",
+      "index": 11,
+      "height": 282,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s12.png",
+      "page": "homepage",
+      "index": 12,
+      "height": 627,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s13.png",
+      "page": "homepage",
+      "index": 13,
+      "height": 186,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s14.png",
+      "page": "homepage",
+      "index": 14,
+      "height": 677,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s15.png",
+      "page": "homepage",
+      "index": 15,
+      "height": 262,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s16.png",
+      "page": "homepage",
+      "index": 16,
+      "height": 457,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Support App",
+        "Build App",
+        "Observe App"
+      ]
+    },
+    {
+      "file": "homepage-s17.png",
+      "page": "homepage",
+      "index": 17,
+      "height": 775,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "homepage-s18.png",
+      "page": "homepage",
+      "index": 18,
+      "height": 540,
+      "bg_class": "yellow",
+      "bg_rgb": [
+        255,
+        230,
+        0
+      ],
+      "headings": []
+    },
+    {
+      "file": "homepage-s19.png",
+      "page": "homepage",
+      "index": 19,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "compare-zendesk": [
+    {
+      "file": "compare-zendesk-s00.png",
+      "page": "compare-zendesk",
+      "index": 0,
+      "height": 766,
+      "bg_class": "yellow",
+      "bg_rgb": [
+        255,
+        230,
+        0
+      ],
+      "headings": [
+        "Zendesk deflects. DevRev resolves."
+      ]
+    },
+    {
+      "file": "compare-zendesk-s01.png",
+      "page": "compare-zendesk",
+      "index": 1,
+      "height": 231,
+      "bg_class": "yellow",
+      "bg_rgb": [
+        255,
+        230,
+        0
+      ],
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s02.png",
+      "page": "compare-zendesk",
+      "index": 2,
+      "height": 136,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s03.png",
+      "page": "compare-zendesk",
+      "index": 3,
+      "height": 237,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s04.png",
+      "page": "compare-zendesk",
+      "index": 4,
+      "height": 299,
+      "bg_class": "white",
+      "bg_rgb": [
+        251,
+        251,
+        251
+      ],
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s05.png",
+      "page": "compare-zendesk",
+      "index": 5,
+      "height": 450,
+      "bg_class": "white",
+      "bg_rgb": [
+        251,
+        251,
+        251
+      ],
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s06.png",
+      "page": "compare-zendesk",
+      "index": 6,
+      "height": 310,
+      "bg_class": "white",
+      "bg_rgb": [
+        242,
+        242,
+        242
+      ],
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s07.png",
+      "page": "compare-zendesk",
+      "index": 7,
+      "height": 516,
+      "bg_class": "white",
+      "bg_rgb": [
+        242,
+        242,
+        242
+      ],
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s08.png",
+      "page": "compare-zendesk",
+      "index": 8,
+      "height": 93,
+      "bg_class": "white",
+      "bg_rgb": [
+        242,
+        242,
+        242
+      ],
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s09.png",
+      "page": "compare-zendesk",
+      "index": 9,
+      "height": 440,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s10.png",
+      "page": "compare-zendesk",
+      "index": 10,
+      "height": 464,
+      "bg_class": "yellow",
+      "bg_rgb": [
+        255,
+        230,
+        0
+      ],
+      "headings": []
+    },
+    {
+      "file": "compare-zendesk-s11.png",
+      "page": "compare-zendesk",
+      "index": 11,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "solutions-sales": [
+    {
+      "file": "solutions-sales-s00.png",
+      "page": "solutions-sales",
+      "index": 0,
+      "height": 895,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Sales teams"
+      ]
+    },
+    {
+      "file": "solutions-sales-s01.png",
+      "page": "solutions-sales",
+      "index": 1,
+      "height": 324,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "This retail loyalty firm* super-charged sales"
+      ]
+    },
+    {
+      "file": "solutions-sales-s02.png",
+      "page": "solutions-sales",
+      "index": 2,
+      "height": 222,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "6 hrs",
+        "30%",
+        "~3 wks"
+      ]
+    },
+    {
+      "file": "solutions-sales-s03.png",
+      "page": "solutions-sales",
+      "index": 3,
+      "height": 112,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s04.png",
+      "page": "solutions-sales",
+      "index": 4,
+      "height": 237,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s05.png",
+      "page": "solutions-sales",
+      "index": 5,
+      "height": 312,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Selling faster isn't a dream - it's a choice"
+      ]
+    },
+    {
+      "file": "solutions-sales-s06.png",
+      "page": "solutions-sales",
+      "index": 6,
+      "height": 823,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Instant intelligence, about every customer",
+        "Know every deal, inside out",
+        "Reliable answers win deals"
+      ]
+    },
+    {
+      "file": "solutions-sales-s07.png",
+      "page": "solutions-sales",
+      "index": 7,
+      "height": 460,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s08.png",
+      "page": "solutions-sales",
+      "index": 8,
+      "height": 286,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Stop scrambling. Start closing."
+      ]
+    },
+    {
+      "file": "solutions-sales-s09.png",
+      "page": "solutions-sales",
+      "index": 9,
+      "height": 1243,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s10.png",
+      "page": "solutions-sales",
+      "index": 10,
+      "height": 174,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s11.png",
+      "page": "solutions-sales",
+      "index": 11,
+      "height": 917,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Follow-ups: automated.",
+        "Notes: logged. CRM: updated.",
+        "Seamless handoffs \u2013 in seconds."
+      ]
+    },
+    {
+      "file": "solutions-sales-s12.png",
+      "page": "solutions-sales",
+      "index": 12,
+      "height": 317,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s13.png",
+      "page": "solutions-sales",
+      "index": 13,
+      "height": 311,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s14.png",
+      "page": "solutions-sales",
+      "index": 14,
+      "height": 984,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s15.png",
+      "page": "solutions-sales",
+      "index": 15,
+      "height": 224,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s16.png",
+      "page": "solutions-sales",
+      "index": 16,
+      "height": 552,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Service desk automation",
+        "Support teams",
+        "Customer support resolution"
+      ]
+    },
+    {
+      "file": "solutions-sales-s17.png",
+      "page": "solutions-sales",
+      "index": 17,
+      "height": 540,
+      "bg_class": "light-gray",
+      "bg_rgb": [
+        255,
+        217,
+        226
+      ],
+      "headings": []
+    },
+    {
+      "file": "solutions-sales-s18.png",
+      "page": "solutions-sales",
+      "index": 18,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "solutions-support": [
+    {
+      "file": "solutions-support-s00.png",
+      "page": "solutions-support",
+      "index": 0,
+      "height": 966,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Customer support teams"
+      ]
+    },
+    {
+      "file": "solutions-support-s01.png",
+      "page": "solutions-support",
+      "index": 1,
+      "height": 300,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Bolt\u2019s support team was pretty fast.",
+        "We made them oh-wow fast."
+      ]
+    },
+    {
+      "file": "solutions-support-s02.png",
+      "page": "solutions-support",
+      "index": 2,
+      "height": 211,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "40%",
+        "25%"
+      ]
+    },
+    {
+      "file": "solutions-support-s03.png",
+      "page": "solutions-support",
+      "index": 3,
+      "height": 112,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s04.png",
+      "page": "solutions-support",
+      "index": 4,
+      "height": 237,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s05.png",
+      "page": "solutions-support",
+      "index": 5,
+      "height": 216,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Choose the AI teammate that helps resolve tickets faster"
+      ]
+    },
+    {
+      "file": "solutions-support-s06.png",
+      "page": "solutions-support",
+      "index": 6,
+      "height": 887,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Summaries: useful. Next steps: vital.",
+        "Real-time context saves the day",
+        "Draft. Reply. Update. Relax."
+      ]
+    },
+    {
+      "file": "solutions-support-s07.png",
+      "page": "solutions-support",
+      "index": 7,
+      "height": 275,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Choose the AI teammate that handles time-killing tasks"
+      ]
+    },
+    {
+      "file": "solutions-support-s08.png",
+      "page": "solutions-support",
+      "index": 8,
+      "height": 1218,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s09.png",
+      "page": "solutions-support",
+      "index": 9,
+      "height": 508,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s10.png",
+      "page": "solutions-support",
+      "index": 10,
+      "height": 243,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s11.png",
+      "page": "solutions-support",
+      "index": 11,
+      "height": 962,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Detect sentiment. Dodge \u2605\u2606\u2606\u2606\u2606 reviews.",
+        "Knowledge gaps: where art thou?",
+        "Audits that audit everything"
+      ]
+    },
+    {
+      "file": "solutions-support-s12.png",
+      "page": "solutions-support",
+      "index": 12,
+      "height": 317,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s13.png",
+      "page": "solutions-support",
+      "index": 13,
+      "height": 436,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s14.png",
+      "page": "solutions-support",
+      "index": 14,
+      "height": 984,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s15.png",
+      "page": "solutions-support",
+      "index": 15,
+      "height": 248,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s16.png",
+      "page": "solutions-support",
+      "index": 16,
+      "height": 552,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Service desk automation",
+        "Customer support resolution",
+        "Sales teams"
+      ]
+    },
+    {
+      "file": "solutions-support-s17.png",
+      "page": "solutions-support",
+      "index": 17,
+      "height": 455,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "solutions-support-s18.png",
+      "page": "solutions-support",
+      "index": 18,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "support-app": [
+    {
+      "file": "support-app-s00.png",
+      "page": "support-app",
+      "index": 0,
+      "height": 930,
+      "bg_class": "black",
+      "bg_rgb": [
+        27,
+        30,
+        34
+      ],
+      "headings": [
+        "SupportSupport AppApp"
+      ]
+    },
+    {
+      "file": "support-app-s01.png",
+      "page": "support-app",
+      "index": 1,
+      "height": 363,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "support-app-s02.png",
+      "page": "support-app",
+      "index": 2,
+      "height": 823,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Zero-touch resolutions",
+        "That issue? Already handled",
+        "On-brand, on-message \u2013 everywhere"
+      ]
+    },
+    {
+      "file": "support-app-s03.png",
+      "page": "support-app",
+      "index": 3,
+      "height": 331,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "support-app-s04.png",
+      "page": "support-app",
+      "index": 4,
+      "height": 1231,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "support-app-s05.png",
+      "page": "support-app",
+      "index": 5,
+      "height": 230,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "support-app-s06.png",
+      "page": "support-app",
+      "index": 6,
+      "height": 1089,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "\u2605\u2606\u2606\u2606\u2606 reviews \u2013 dodged",
+        "Quality reviews on tap",
+        "Self-learning knowledge base"
+      ]
+    },
+    {
+      "file": "support-app-s07.png",
+      "page": "support-app",
+      "index": 7,
+      "height": 254,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "support-app-s08.png",
+      "page": "support-app",
+      "index": 8,
+      "height": 343,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "support-app-s09.png",
+      "page": "support-app",
+      "index": 9,
+      "height": 258,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "support-app-s10.png",
+      "page": "support-app",
+      "index": 10,
+      "height": 492,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "support-app-s11.png",
+      "page": "support-app",
+      "index": 11,
+      "height": 800,
+      "bg_class": "white",
+      "bg_rgb": [
+        244,
+        244,
+        244
+      ],
+      "headings": []
+    },
+    {
+      "file": "support-app-s12.png",
+      "page": "support-app",
+      "index": 12,
+      "height": 425,
+      "bg_class": "white",
+      "bg_rgb": [
+        242,
+        242,
+        242
+      ],
+      "headings": []
+    },
+    {
+      "file": "support-app-s13.png",
+      "page": "support-app",
+      "index": 13,
+      "height": 364,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "PowerfulPowerful apps forapps for everyevery teamteam"
+      ]
+    },
+    {
+      "file": "support-app-s14.png",
+      "page": "support-app",
+      "index": 14,
+      "height": 1408,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "support-app-s15.png",
+      "page": "support-app",
+      "index": 15,
+      "height": 540,
+      "bg_class": "custom",
+      "bg_rgb": [
+        18,
+        77,
+        0
+      ],
+      "headings": []
+    },
+    {
+      "file": "support-app-s16.png",
+      "page": "support-app",
+      "index": 16,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "build-app": [
+    {
+      "file": "build-app-s00.png",
+      "page": "build-app",
+      "index": 0,
+      "height": 917,
+      "bg_class": "custom",
+      "bg_rgb": [
+        47,
+        23,
+        77
+      ],
+      "headings": [
+        "BuildBuild AppApp"
+      ]
+    },
+    {
+      "file": "build-app-s01.png",
+      "page": "build-app",
+      "index": 1,
+      "height": 363,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s02.png",
+      "page": "build-app",
+      "index": 2,
+      "height": 887,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Put customers first",
+        "Plan with confidence",
+        "Forget the overhead"
+      ]
+    },
+    {
+      "file": "build-app-s03.png",
+      "page": "build-app",
+      "index": 3,
+      "height": 331,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s04.png",
+      "page": "build-app",
+      "index": 4,
+      "height": 1255,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s05.png",
+      "page": "build-app",
+      "index": 5,
+      "height": 299,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s06.png",
+      "page": "build-app",
+      "index": 6,
+      "height": 977,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Close the loop faster",
+        "Anticipate what\u2019s next",
+        "See clearly, improve constantly"
+      ]
+    },
+    {
+      "file": "build-app-s07.png",
+      "page": "build-app",
+      "index": 7,
+      "height": 331,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s08.png",
+      "page": "build-app",
+      "index": 8,
+      "height": 624,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s09.png",
+      "page": "build-app",
+      "index": 9,
+      "height": 330,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s10.png",
+      "page": "build-app",
+      "index": 10,
+      "height": 343,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s11.png",
+      "page": "build-app",
+      "index": 11,
+      "height": 800,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s12.png",
+      "page": "build-app",
+      "index": 12,
+      "height": 409,
+      "bg_class": "white",
+      "bg_rgb": [
+        242,
+        242,
+        242
+      ],
+      "headings": []
+    },
+    {
+      "file": "build-app-s13.png",
+      "page": "build-app",
+      "index": 13,
+      "height": 306,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "PowerfulPowerful apps forapps for everyevery teamteam"
+      ]
+    },
+    {
+      "file": "build-app-s14.png",
+      "page": "build-app",
+      "index": 14,
+      "height": 1440,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "build-app-s15.png",
+      "page": "build-app",
+      "index": 15,
+      "height": 540,
+      "bg_class": "custom",
+      "bg_rgb": [
+        57,
+        104,
+        246
+      ],
+      "headings": []
+    },
+    {
+      "file": "build-app-s16.png",
+      "page": "build-app",
+      "index": 16,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "agent-studio": [
+    {
+      "file": "agent-studio-s00.png",
+      "page": "agent-studio",
+      "index": 0,
+      "height": 1046,
+      "bg_class": "custom",
+      "bg_rgb": [
+        69,
+        41,
+        60
+      ],
+      "headings": [
+        "AgentAgent StudioStudio"
+      ]
+    },
+    {
+      "file": "agent-studio-s01.png",
+      "page": "agent-studio",
+      "index": 1,
+      "height": 363,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "agent-studio-s02.png",
+      "page": "agent-studio",
+      "index": 2,
+      "height": 887,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Code: optional. Context: automatic.",
+        "Skills: plain language, real work",
+        "Already connected"
+      ]
+    },
+    {
+      "file": "agent-studio-s03.png",
+      "page": "agent-studio",
+      "index": 3,
+      "height": 235,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "agent-studio-s04.png",
+      "page": "agent-studio",
+      "index": 4,
+      "height": 1351,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "agent-studio-s05.png",
+      "page": "agent-studio",
+      "index": 5,
+      "height": 299,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "agent-studio-s06.png",
+      "page": "agent-studio",
+      "index": 6,
+      "height": 985,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Your agents. Your guardrails.",
+        "Real-time metrics. Instant tweaks.",
+        "Auditors, come at us"
+      ]
+    },
+    {
+      "file": "agent-studio-s07.png",
+      "page": "agent-studio",
+      "index": 7,
+      "height": 864,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "agent-studio-s08.png",
+      "page": "agent-studio",
+      "index": 8,
+      "height": 324,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "HowHow teamsteams useuse ComputerComputer"
+      ]
+    },
+    {
+      "file": "agent-studio-s09.png",
+      "page": "agent-studio",
+      "index": 9,
+      "height": 520,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Service desk automation",
+        "Customer support resolution",
+        "Support teams"
+      ]
+    },
+    {
+      "file": "agent-studio-s10.png",
+      "page": "agent-studio",
+      "index": 10,
+      "height": 540,
+      "bg_class": "orange",
+      "bg_rgb": [
+        255,
+        137,
+        58
+      ],
+      "headings": []
+    },
+    {
+      "file": "agent-studio-s11.png",
+      "page": "agent-studio",
+      "index": 11,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "pricing": [
+    {
+      "file": "pricing-s00.png",
+      "page": "pricing",
+      "index": 0,
+      "height": 412,
+      "bg_class": "blue",
+      "bg_rgb": [
+        88,
+        10,
+        230
+      ],
+      "headings": []
+    },
+    {
+      "file": "pricing-s01.png",
+      "page": "pricing",
+      "index": 1,
+      "height": 1093,
+      "bg_class": "white",
+      "bg_rgb": [
+        242,
+        242,
+        242
+      ],
+      "headings": []
+    },
+    {
+      "file": "pricing-s02.png",
+      "page": "pricing",
+      "index": 2,
+      "height": 268,
+      "bg_class": "white",
+      "bg_rgb": [
+        242,
+        242,
+        242
+      ],
+      "headings": [
+        "+ READ MORE"
+      ]
+    },
+    {
+      "file": "pricing-s03.png",
+      "page": "pricing",
+      "index": 3,
+      "height": 187,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "pricing-s04.png",
+      "page": "pricing",
+      "index": 4,
+      "height": 560,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "pricing-s05.png",
+      "page": "pricing",
+      "index": 5,
+      "height": 155,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "pricing-s06.png",
+      "page": "pricing",
+      "index": 6,
+      "height": 520,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Support App",
+        "Build App",
+        "Observe App"
+      ]
+    },
+    {
+      "file": "pricing-s07.png",
+      "page": "pricing",
+      "index": 7,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "about": [
+    {
+      "file": "about-s00.png",
+      "page": "about",
+      "index": 0,
+      "height": 792,
+      "bg_class": "custom",
+      "bg_rgb": [
+        77,
+        17,
+        30
+      ],
+      "headings": []
+    },
+    {
+      "file": "about-s01.png",
+      "page": "about",
+      "index": 1,
+      "height": 687,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s02.png",
+      "page": "about",
+      "index": 2,
+      "height": 281,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s03.png",
+      "page": "about",
+      "index": 3,
+      "height": 459,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s04.png",
+      "page": "about",
+      "index": 4,
+      "height": 221,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s05.png",
+      "page": "about",
+      "index": 5,
+      "height": 919,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s06.png",
+      "page": "about",
+      "index": 6,
+      "height": 444,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s07.png",
+      "page": "about",
+      "index": 7,
+      "height": 556,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Board of directors",
+        "Investors",
+        "Advisors"
+      ]
+    },
+    {
+      "file": "about-s08.png",
+      "page": "about",
+      "index": 8,
+      "height": 222,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s09.png",
+      "page": "about",
+      "index": 9,
+      "height": 805,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s10.png",
+      "page": "about",
+      "index": 10,
+      "height": 686,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s11.png",
+      "page": "about",
+      "index": 11,
+      "height": 257,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "about-s12.png",
+      "page": "about",
+      "index": 12,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "case-study": [
+    {
+      "file": "case-study-s00.png",
+      "page": "case-study",
+      "index": 0,
+      "height": 11699,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Customer Stories",
+        "Solution",
+        "Industry"
+      ]
+    },
+    {
+      "file": "case-study-s01.png",
+      "page": "case-study",
+      "index": 1,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "how-computer-works": [
+    {
+      "file": "how-computer-works-s00.png",
+      "page": "how-computer-works",
+      "index": 0,
+      "height": 1131,
+      "bg_class": "custom",
+      "bg_rgb": [
+        73,
+        43,
+        5
+      ],
+      "headings": [
+        "MoreMore thanthan youryour averageaverage wordword calculatorcalculator"
+      ]
+    },
+    {
+      "file": "how-computer-works-s01.png",
+      "page": "how-computer-works",
+      "index": 1,
+      "height": 331,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "SeeSee whatwhat makesmakes ComputerComputer ticktick"
+      ]
+    },
+    {
+      "file": "how-computer-works-s02.png",
+      "page": "how-computer-works",
+      "index": 2,
+      "height": 842,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "how-computer-works-s03.png",
+      "page": "how-computer-works",
+      "index": 3,
+      "height": 433,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "ConnectConnect allall youryour datadata andand keepkeep itit inin sync.sync."
+      ]
+    },
+    {
+      "file": "how-computer-works-s04.png",
+      "page": "how-computer-works",
+      "index": 4,
+      "height": 887,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Vast connector ecosystem",
+        "Down with data wrangling",
+        "Continuous updates"
+      ]
+    },
+    {
+      "file": "how-computer-works-s05.png",
+      "page": "how-computer-works",
+      "index": 5,
+      "height": 331,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "how-computer-works-s06.png",
+      "page": "how-computer-works",
+      "index": 6,
+      "height": 1291,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "how-computer-works-s07.png",
+      "page": "how-computer-works",
+      "index": 7,
+      "height": 331,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "how-computer-works-s08.png",
+      "page": "how-computer-works",
+      "index": 8,
+      "height": 718,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "how-computer-works-s09.png",
+      "page": "how-computer-works",
+      "index": 9,
+      "height": 800,
+      "bg_class": "white",
+      "bg_rgb": [
+        244,
+        244,
+        244
+      ],
+      "headings": []
+    },
+    {
+      "file": "how-computer-works-s10.png",
+      "page": "how-computer-works",
+      "index": 10,
+      "height": 304,
+      "bg_class": "white",
+      "bg_rgb": [
+        244,
+        244,
+        244
+      ],
+      "headings": []
+    },
+    {
+      "file": "how-computer-works-s11.png",
+      "page": "how-computer-works",
+      "index": 11,
+      "height": 324,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "How teams use Computer"
+      ]
+    },
+    {
+      "file": "how-computer-works-s12.png",
+      "page": "how-computer-works",
+      "index": 12,
+      "height": 520,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Service desk automation",
+        "Customer support resolution",
+        "Support teams"
+      ]
+    },
+    {
+      "file": "how-computer-works-s13.png",
+      "page": "how-computer-works",
+      "index": 13,
+      "height": 540,
+      "bg_class": "custom",
+      "bg_rgb": [
+        255,
+        147,
+        172
+      ],
+      "headings": []
+    },
+    {
+      "file": "how-computer-works-s14.png",
+      "page": "how-computer-works",
+      "index": 14,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ],
+  "meet-computer": [
+    {
+      "file": "meet-computer-s00.png",
+      "page": "meet-computer",
+      "index": 0,
+      "height": 617,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "meet-computer-s01.png",
+      "page": "meet-computer",
+      "index": 1,
+      "height": 363,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "meet-computer-s02.png",
+      "page": "meet-computer",
+      "index": 2,
+      "height": 887,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Find it all",
+        "Effortless summaries",
+        "Crunch numbers"
+      ]
+    },
+    {
+      "file": "meet-computer-s03.png",
+      "page": "meet-computer",
+      "index": 3,
+      "height": 331,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "meet-computer-s04.png",
+      "page": "meet-computer",
+      "index": 4,
+      "height": 1237,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "meet-computer-s05.png",
+      "page": "meet-computer",
+      "index": 5,
+      "height": 262,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "meet-computer-s06.png",
+      "page": "meet-computer",
+      "index": 6,
+      "height": 959,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Generate materials",
+        "Take action and automate tasks",
+        "Agent management"
+      ]
+    },
+    {
+      "file": "meet-computer-s07.png",
+      "page": "meet-computer",
+      "index": 7,
+      "height": 800,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": []
+    },
+    {
+      "file": "meet-computer-s08.png",
+      "page": "meet-computer",
+      "index": 8,
+      "height": 425,
+      "bg_class": "white",
+      "bg_rgb": [
+        242,
+        242,
+        242
+      ],
+      "headings": []
+    },
+    {
+      "file": "meet-computer-s09.png",
+      "page": "meet-computer",
+      "index": 9,
+      "height": 324,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "HowHow teamsteams useuse ComputerComputer"
+      ]
+    },
+    {
+      "file": "meet-computer-s10.png",
+      "page": "meet-computer",
+      "index": 10,
+      "height": 520,
+      "bg_class": "transparent",
+      "bg_rgb": null,
+      "headings": [
+        "Service desk automation",
+        "Customer support resolution",
+        "Support teams"
+      ]
+    },
+    {
+      "file": "meet-computer-s11.png",
+      "page": "meet-computer",
+      "index": 11,
+      "height": 540,
+      "bg_class": "custom",
+      "bg_rgb": [
+        136,
+        84,
+        246
+      ],
+      "headings": []
+    },
+    {
+      "file": "meet-computer-s12.png",
+      "page": "meet-computer",
+      "index": 12,
+      "height": 950,
+      "bg_class": "black",
+      "bg_rgb": [
+        0,
+        0,
+        0
+      ],
+      "headings": []
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{BRAND_NAME}} - Email Template</title>
+    <!--[if mso]>
+    <noscript>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+    </noscript>
+    <![endif]-->
+    <style>
+        /* Reset for email clients */
+        body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        img { -ms-interpolation-mode: bicubic; }
+        img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+        body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
+    </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f4f7; font-family: {{BODY_FONT}}, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+
+<!-- Preview text (hidden) -->
+<div style="display: none; font-size: 1px; color: #f4f4f7; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden;">
+    [Email preview text - first 90 characters visible in inbox]
+</div>
+
+<!-- Wrapper table -->
+<table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f4f4f7;">
+<tr>
+<td align="center" style="padding: 32px 16px;">
+
+    <!-- Email container -->
+    <table role="presentation" cellpadding="0" cellspacing="0" width="600" style="background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+
+        <!-- Header -->
+        <tr>
+            <td style="background-color: {{BRAND_PRIMARY}}; padding: 24px 32px; text-align: center;">
+                <span style="font-family: {{HEADING_FONT}}, sans-serif; font-size: 20px; font-weight: 700; color: #ffffff; letter-spacing: 0.02em;">
+                    {{BRAND_NAME}}
+                </span>
+            </td>
+        </tr>
+
+        <!-- Hero section -->
+        <tr>
+            <td style="padding: 48px 40px 32px;">
+                <h1 style="font-family: {{HEADING_FONT}}, sans-serif; font-size: 28px; font-weight: 700; color: {{BRAND_TEXT}}; line-height: 1.2; margin: 0 0 16px;">
+                    [Email Headline Goes Here]
+                </h1>
+                <p style="font-size: 16px; color: #555555; line-height: 1.6; margin: 0 0 24px;">
+                    [Opening paragraph. Greet the reader and explain why you're reaching out. Keep it personal and direct.]
+                </p>
+            </td>
+        </tr>
+
+        <!-- CTA Button -->
+        <tr>
+            <td style="padding: 0 40px 32px;">
+                <table role="presentation" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td style="background-color: {{BRAND_PRIMARY}}; border-radius: 6px;">
+                            <a href="#" style="display: inline-block; padding: 14px 32px; font-family: {{HEADING_FONT}}, sans-serif; font-size: 16px; font-weight: 600; color: #ffffff; text-decoration: none;">
+                                [Call to Action]
+                            </a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- Content section -->
+        <tr>
+            <td style="padding: 0 40px 32px;">
+                <p style="font-size: 15px; color: #555555; line-height: 1.6; margin: 0 0 16px;">
+                    [Main content paragraph. Provide value, context, or details about what you're sharing.]
+                </p>
+
+                <!-- Feature/benefit list -->
+                <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="margin: 24px 0;">
+                    <tr>
+                        <td style="padding: 12px 0; border-bottom: 1px solid #eee;">
+                            <table role="presentation" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td style="width: 8px; height: 8px; background-color: {{BRAND_PRIMARY}}; border-radius: 50; vertical-align: top; padding-top: 6px;"></td>
+                                    <td style="padding-left: 12px;">
+                                        <strong style="font-size: 14px; color: {{BRAND_TEXT}};">[Benefit One]</strong>
+                                        <br>
+                                        <span style="font-size: 13px; color: #888;">[Brief description]</span>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px 0; border-bottom: 1px solid #eee;">
+                            <table role="presentation" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td style="width: 8px; height: 8px; background-color: {{BRAND_PRIMARY}}; border-radius: 50%; vertical-align: top; padding-top: 6px;"></td>
+                                    <td style="padding-left: 12px;">
+                                        <strong style="font-size: 14px; color: {{BRAND_TEXT}};">[Benefit Two]</strong>
+                                        <br>
+                                        <span style="font-size: 13px; color: #888;">[Brief description]</span>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px 0;">
+                            <table role="presentation" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td style="width: 8px; height: 8px; background-color: {{BRAND_PRIMARY}}; border-radius: 50%; vertical-align: top; padding-top: 6px;"></td>
+                                    <td style="padding-left: 12px;">
+                                        <strong style="font-size: 14px; color: {{BRAND_TEXT}};">[Benefit Three]</strong>
+                                        <br>
+                                        <span style="font-size: 13px; color: #888;">[Brief description]</span>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <p style="font-size: 15px; color: #555555; line-height: 1.6; margin: 0;">
+                    [Closing paragraph. Reinforce the value and create a natural transition to the CTA.]
+                </p>
+            </td>
+        </tr>
+
+        <!-- Secondary CTA -->
+        <tr>
+            <td style="padding: 0 40px 40px;">
+                <table role="presentation" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td style="border: 2px solid {{BRAND_PRIMARY}}; border-radius: 6px;">
+                            <a href="#" style="display: inline-block; padding: 12px 28px; font-family: {{HEADING_FONT}}, sans-serif; font-size: 15px; font-weight: 600; color: {{BRAND_PRIMARY}}; text-decoration: none;">
+                                [Secondary Action]
+                            </a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- Divider -->
+        <tr>
+            <td style="padding: 0 40px;">
+                <hr style="border: none; border-top: 1px solid #eee; margin: 0;">
+            </td>
+        </tr>
+
+        <!-- Footer -->
+        <tr>
+            <td style="padding: 24px 40px 32px; text-align: center;">
+                <p style="font-size: 13px; color: #999999; margin: 0 0 8px;">
+                    {{BRAND_NAME}} &middot; [Address or tagline]
+                </p>
+                <p style="font-size: 12px; color: #bbbbbb; margin: 0;">
+                    <a href="#" style="color: #bbbbbb; text-decoration: underline;">Unsubscribe</a>
+                    &nbsp;&middot;&nbsp;
+                    <a href="#" style="color: #bbbbbb; text-decoration: underline;">Preferences</a>
+                    &nbsp;&middot;&nbsp;
+                    <a href="#" style="color: #bbbbbb; text-decoration: underline;">View in browser</a>
+                </p>
+            </td>
+        </tr>
+
+    </table>
+    <!-- /Email container -->
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>

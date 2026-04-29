@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Brand Design System",
+  "description": "Master state file for the brand design system, tracking sources, primitives, tokens, and generated artifacts.",
+  "type": "object",
+  "required": ["version", "primitives"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "version": { "type": "string" },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": { "type": "string", "enum": ["pdf", "image", "url", "text", "file"] },
+          "path": { "type": "string" },
+          "url": { "type": "string" },
+          "description": { "type": "string" },
+          "ingestedAt": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "primitives": {
+      "$ref": "brand-primitives.schema.json"
+    },
+    "tokenFile": { "type": "string", "description": "Path to the DTCG token JSON file" },
+    "cssFile": { "type": "string", "description": "Path to the CSS custom properties file" },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": { "type": "string" },
+          "path": { "type": "string" },
+          "generatedAt": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "refinementHistory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "change": { "type": "string" },
+          "timestamp": { "type": "string", "format": "date-time" },
+          "before": {},
+          "after": {}
+        }
+      }
+    }
+  }
+}

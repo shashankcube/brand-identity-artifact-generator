@@ -1,0 +1,212 @@
+{
+  "color": {
+    "$type": "color",
+    "primary": {
+      "50": { "$value": "#E6F0FF", "$description": "Lightest primary tint" },
+      "100": { "$value": "#CCE0FF" },
+      "200": { "$value": "#99C2FF" },
+      "300": { "$value": "#66A3FF" },
+      "400": { "$value": "#3385FF" },
+      "500": { "$value": "#0066CC", "$description": "Primary brand color" },
+      "600": { "$value": "#0052A3" },
+      "700": { "$value": "#003D7A" },
+      "800": { "$value": "#002952" },
+      "900": { "$value": "#001429" },
+      "950": { "$value": "#000A14" }
+    },
+    "secondary": {
+      "50": { "$value": "#FFF3ED" },
+      "100": { "$value": "#FFE0CC" },
+      "200": { "$value": "#FFC299" },
+      "300": { "$value": "#FFA366" },
+      "400": { "$value": "#FF8533" },
+      "500": { "$value": "#FF6B35", "$description": "Secondary brand color" },
+      "600": { "$value": "#CC5629" },
+      "700": { "$value": "#99401E" },
+      "800": { "$value": "#662B14" },
+      "900": { "$value": "#33150A" },
+      "950": { "$value": "#1A0B05" }
+    },
+    "neutral": {
+      "50": { "$value": "#F9FAFB" },
+      "100": { "$value": "#F3F4F6" },
+      "200": { "$value": "#E5E7EB" },
+      "300": { "$value": "#D1D5DB" },
+      "400": { "$value": "#9CA3AF" },
+      "500": { "$value": "#6B7280" },
+      "600": { "$value": "#4B5563" },
+      "700": { "$value": "#374151" },
+      "800": { "$value": "#1F2937" },
+      "900": { "$value": "#1A1A2E", "$description": "Text color" },
+      "950": { "$value": "#0F0F1A" }
+    },
+    "semantic": {
+      "success": { "$value": "#22C55E", "$description": "Success state" },
+      "warning": { "$value": "#F59E0B", "$description": "Warning state" },
+      "error": { "$value": "#EF4444", "$description": "Error state" },
+      "info": { "$value": "#3B82F6", "$description": "Information state" }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "heading": { "$value": ["Inter", "sans-serif"], "$description": "Heading font stack" },
+      "body": { "$value": ["Inter", "sans-serif"], "$description": "Body font stack" },
+      "mono": { "$value": ["JetBrains Mono", "monospace"], "$description": "Monospace font stack" }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "medium": { "$value": 500 },
+      "semibold": { "$value": 600 },
+      "bold": { "$value": 700 }
+    },
+    "size": {
+      "$type": "dimension",
+      "xs": { "$value": { "value": 0.75, "unit": "rem" }, "$description": "12px" },
+      "sm": { "$value": { "value": 0.875, "unit": "rem" }, "$description": "14px" },
+      "base": { "$value": { "value": 1, "unit": "rem" }, "$description": "16px base" },
+      "lg": { "$value": { "value": 1.25, "unit": "rem" }, "$description": "20px" },
+      "xl": { "$value": { "value": 1.563, "unit": "rem" }, "$description": "25px" },
+      "2xl": { "$value": { "value": 1.953, "unit": "rem" }, "$description": "31.25px" },
+      "3xl": { "$value": { "value": 2.441, "unit": "rem" }, "$description": "39px" },
+      "4xl": { "$value": { "value": 3.052, "unit": "rem" }, "$description": "48.8px" }
+    },
+    "lineHeight": {
+      "$type": "number",
+      "tight": { "$value": 1.1 },
+      "snug": { "$value": 1.25 },
+      "normal": { "$value": 1.5 },
+      "relaxed": { "$value": 1.625 },
+      "loose": { "$value": 2 }
+    }
+  },
+  "spacing": {
+    "$type": "dimension",
+    "0": { "$value": { "value": 0, "unit": "rem" } },
+    "0.5": { "$value": { "value": 0.125, "unit": "rem" }, "$description": "2px" },
+    "1": { "$value": { "value": 0.25, "unit": "rem" }, "$description": "4px" },
+    "1.5": { "$value": { "value": 0.375, "unit": "rem" }, "$description": "6px" },
+    "2": { "$value": { "value": 0.5, "unit": "rem" }, "$description": "8px" },
+    "3": { "$value": { "value": 0.75, "unit": "rem" }, "$description": "12px" },
+    "4": { "$value": { "value": 1, "unit": "rem" }, "$description": "16px" },
+    "6": { "$value": { "value": 1.5, "unit": "rem" }, "$description": "24px" },
+    "8": { "$value": { "value": 2, "unit": "rem" }, "$description": "32px" },
+    "12": { "$value": { "value": 3, "unit": "rem" }, "$description": "48px" },
+    "16": { "$value": { "value": 4, "unit": "rem" }, "$description": "64px" },
+    "24": { "$value": { "value": 6, "unit": "rem" }, "$description": "96px" },
+    "32": { "$value": { "value": 8, "unit": "rem" }, "$description": "128px" }
+  },
+  "border": {
+    "radius": {
+      "$type": "dimension",
+      "none": { "$value": { "value": 0, "unit": "px" } },
+      "sm": { "$value": { "value": 4, "unit": "px" } },
+      "md": { "$value": { "value": 8, "unit": "px" } },
+      "lg": { "$value": { "value": 16, "unit": "px" } },
+      "full": { "$value": { "value": 9999, "unit": "px" } }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "sm": {
+      "$value": {
+        "offsetX": { "value": 0, "unit": "px" },
+        "offsetY": { "value": 1, "unit": "px" },
+        "blur": { "value": 2, "unit": "px" },
+        "spread": { "value": 0, "unit": "px" },
+        "color": "rgba(0,0,0,0.05)"
+      },
+      "$description": "Subtle shadow for cards and inputs"
+    },
+    "md": {
+      "$value": {
+        "offsetX": { "value": 0, "unit": "px" },
+        "offsetY": { "value": 4, "unit": "px" },
+        "blur": { "value": 6, "unit": "px" },
+        "spread": { "value": -1, "unit": "px" },
+        "color": "rgba(0,0,0,0.1)"
+      },
+      "$description": "Medium shadow for dropdowns and popovers"
+    },
+    "lg": {
+      "$value": {
+        "offsetX": { "value": 0, "unit": "px" },
+        "offsetY": { "value": 10, "unit": "px" },
+        "blur": { "value": 15, "unit": "px" },
+        "spread": { "value": -3, "unit": "px" },
+        "color": "rgba(0,0,0,0.1)"
+      },
+      "$description": "Large shadow for modals and elevated surfaces"
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "heading-1": {
+      "$value": {
+        "fontFamily": ["Inter", "sans-serif"],
+        "fontSize": { "value": 3.052, "unit": "rem" },
+        "fontWeight": 700,
+        "lineHeight": 1.1,
+        "letterSpacing": { "value": -0.02, "unit": "em" }
+      },
+      "$description": "Page title"
+    },
+    "heading-2": {
+      "$value": {
+        "fontFamily": ["Inter", "sans-serif"],
+        "fontSize": { "value": 2.441, "unit": "rem" },
+        "fontWeight": 700,
+        "lineHeight": 1.15,
+        "letterSpacing": { "value": -0.015, "unit": "em" }
+      },
+      "$description": "Section heading"
+    },
+    "heading-3": {
+      "$value": {
+        "fontFamily": ["Inter", "sans-serif"],
+        "fontSize": { "value": 1.953, "unit": "rem" },
+        "fontWeight": 600,
+        "lineHeight": 1.2,
+        "letterSpacing": { "value": -0.01, "unit": "em" }
+      },
+      "$description": "Subsection heading"
+    },
+    "heading-4": {
+      "$value": {
+        "fontFamily": ["Inter", "sans-serif"],
+        "fontSize": { "value": 1.563, "unit": "rem" },
+        "fontWeight": 600,
+        "lineHeight": 1.25
+      },
+      "$description": "Card heading"
+    },
+    "body": {
+      "$value": {
+        "fontFamily": ["Inter", "sans-serif"],
+        "fontSize": { "value": 1, "unit": "rem" },
+        "fontWeight": 400,
+        "lineHeight": 1.6
+      },
+      "$description": "Default body text"
+    },
+    "body-small": {
+      "$value": {
+        "fontFamily": ["Inter", "sans-serif"],
+        "fontSize": { "value": 0.875, "unit": "rem" },
+        "fontWeight": 400,
+        "lineHeight": 1.5
+      },
+      "$description": "Small body text"
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": ["Inter", "sans-serif"],
+        "fontSize": { "value": 0.75, "unit": "rem" },
+        "fontWeight": 500,
+        "lineHeight": 1.4
+      },
+      "$description": "Caption and label text"
+    }
+  }
+}

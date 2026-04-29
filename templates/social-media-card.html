@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{BRAND_NAME}} - Social Media Cards</title>
+    <style>
+{{BRAND_CSS}}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: {{BODY_FONT}}, system-ui, sans-serif;
+    background: #f0f0f0;
+    padding: 48px;
+}
+
+h2 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    text-align: center;
+    margin-bottom: 8px;
+    color: {{BRAND_TEXT}};
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    margin-bottom: 48px;
+    font-size: 0.9rem;
+}
+
+.card-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+}
+
+.card-label {
+    font-size: 0.8rem;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+    text-align: center;
+    font-family: monospace;
+}
+
+/* ─── LinkedIn / OG Image (1200x630) ─── */
+.card-og {
+    width: 600px; /* half-size for display */
+    height: 315px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+    display: flex;
+}
+
+.card-og .og-left {
+    flex: 1;
+    background: {{BRAND_PRIMARY}};
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 32px;
+    color: white;
+}
+
+.card-og .og-left .brand {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    opacity: 0.7;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.card-og .og-left h3 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.card-og .og-left p {
+    font-size: 0.8rem;
+    opacity: 0.8;
+    line-height: 1.5;
+}
+
+.card-og .og-right {
+    width: 40%;
+    background: linear-gradient(135deg, {{BRAND_SECONDARY}}, {{BRAND_PRIMARY}});
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: white;
+    opacity: 0.3;
+}
+
+/* ─── Twitter / X Card (1200x675 -> 16:9) ─── */
+.card-twitter {
+    width: 600px;
+    height: 338px;
+    background: {{BRAND_PRIMARY}};
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 48px;
+    position: relative;
+}
+
+.card-twitter::before {
+    content: "";
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 200px;
+    height: 200px;
+    background: {{BRAND_SECONDARY}};
+    border-radius: 50%;
+    opacity: 0.15;
+}
+
+.card-twitter::after {
+    content: "";
+    position: absolute;
+    bottom: -40px;
+    left: -40px;
+    width: 150px;
+    height: 150px;
+    background: {{BRAND_SECONDARY}};
+    border-radius: 50%;
+    opacity: 0.1;
+}
+
+.card-twitter .brand {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    opacity: 0.6;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 1;
+}
+
+.card-twitter h3 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    max-width: 450px;
+    position: relative;
+    z-index: 1;
+}
+
+.card-twitter p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    max-width: 400px;
+    position: relative;
+    z-index: 1;
+}
+
+/* ─── Instagram Square (1080x1080) ─── */
+.card-instagram {
+    width: 400px;
+    height: 400px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+    background: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-instagram .ig-top {
+    flex: 1;
+    background: linear-gradient(135deg, {{BRAND_PRIMARY}}, {{BRAND_SECONDARY}});
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 32px;
+}
+
+.card-instagram .ig-top h3 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    max-width: 300px;
+}
+
+.card-instagram .ig-bottom {
+    padding: 24px;
+    text-align: center;
+}
+
+.card-instagram .ig-bottom .brand {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: {{BRAND_PRIMARY}};
+    letter-spacing: 0.05em;
+}
+
+.card-instagram .ig-bottom p {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 4px;
+}
+
+/* ─── Story Format (1080x1920) ─── */
+.card-story {
+    width: 270px;
+    height: 480px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+    background: {{BRAND_PRIMARY}};
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 32px 24px;
+    color: white;
+    position: relative;
+}
+
+.card-story::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(0,0,0,0.3));
+}
+
+.card-story .story-brand {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.7;
+    position: relative;
+    z-index: 1;
+}
+
+.card-story .story-content {
+    position: relative;
+    z-index: 1;
+}
+
+.card-story h3 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.card-story p {
+    font-size: 0.8rem;
+    opacity: 0.8;
+    line-height: 1.5;
+}
+
+.card-story .swipe-up {
+    font-size: 0.75rem;
+    text-align: center;
+    opacity: 0.6;
+    position: relative;
+    z-index: 1;
+}
+    </style>
+</head>
+<body>
+
+<h2>{{BRAND_NAME}} Social Media Templates</h2>
+<p class="subtitle">Branded card templates for various social platforms</p>
+
+<div class="card-grid">
+
+    <!-- LinkedIn / OG Card -->
+    <div>
+        <div class="card-label">LinkedIn / Open Graph (1200 x 630)</div>
+        <div class="card-og">
+            <div class="og-left">
+                <div class="brand">{{BRAND_NAME}}</div>
+                <h3>[Post Title or Headline Goes Here]</h3>
+                <p>[Brief supporting text or description for the post.]</p>
+            </div>
+            <div class="og-right"></div>
+        </div>
+    </div>
+
+    <!-- Twitter / X Card -->
+    <div>
+        <div class="card-label">Twitter / X Card (1200 x 675)</div>
+        <div class="card-twitter">
+            <div class="brand">{{BRAND_NAME}}</div>
+            <h3>[Tweet Card Headline]</h3>
+            <p>[Supporting text or key message]</p>
+        </div>
+    </div>
+
+    <!-- Instagram Square -->
+    <div>
+        <div class="card-label">Instagram Post (1080 x 1080)</div>
+        <div class="card-instagram">
+            <div class="ig-top">
+                <h3>[Instagram Post Headline]</h3>
+            </div>
+            <div class="ig-bottom">
+                <div class="brand">{{BRAND_NAME}}</div>
+                <p>{{BRAND_TAGLINE}}</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Story -->
+    <div>
+        <div class="card-label">Story (1080 x 1920)</div>
+        <div class="card-story">
+            <div class="story-brand">{{BRAND_NAME}}</div>
+            <div class="story-content">
+                <h3>[Story Headline]</h3>
+                <p>[Brief message for the story format.]</p>
+            </div>
+            <div class="swipe-up">Swipe up</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

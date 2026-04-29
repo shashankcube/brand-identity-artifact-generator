@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Brand Primitives",
+  "description": "Structured brand identity primitives extracted from brand guidelines.",
+  "type": "object",
+  "required": ["brand", "colors", "typography"],
+  "properties": {
+    "brand": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "description": "Company/brand name" },
+        "tagline": { "type": "string", "description": "Brand tagline or slogan" },
+        "description": { "type": "string", "description": "Brief brand description" }
+      }
+    },
+    "colors": {
+      "type": "object",
+      "required": ["primary"],
+      "properties": {
+        "primary": { "$ref": "#/$defs/colorDef" },
+        "secondary": { "$ref": "#/$defs/colorDef" },
+        "neutrals": {
+          "type": "array",
+          "items": {
+            "allOf": [{ "$ref": "#/$defs/colorDef" }],
+            "properties": {
+              "role": { "type": "string", "enum": ["text", "background", "border", "muted"] }
+            }
+          }
+        },
+        "accents": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/colorDef" }
+        },
+        "semantic": {
+          "type": "object",
+          "properties": {
+            "success": { "type": "string", "pattern": "^#[0-9A-Fa-f]{3,6}$" },
+            "warning": { "type": "string", "pattern": "^#[0-9A-Fa-f]{3,6}$" },
+            "error": { "type": "string", "pattern": "^#[0-9A-Fa-f]{3,6}$" },
+            "info": { "type": "string", "pattern": "^#[0-9A-Fa-f]{3,6}$" }
+          }
+        }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "properties": {
+        "headingFamily": { "type": "array", "items": { "type": "string" } },
+        "bodyFamily": { "type": "array", "items": { "type": "string" } },
+        "monoFamily": { "type": "array", "items": { "type": "string" } },
+        "scale": {
+          "type": "object",
+          "properties": {
+            "base": { "type": "number", "minimum": 10, "maximum": 32 },
+            "ratio": { "type": "number", "minimum": 1.0, "maximum": 2.0 },
+            "unit": { "type": "string", "enum": ["px", "rem"] }
+          }
+        },
+        "weights": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 100, "maximum": 900 }
+        }
+      }
+    },
+    "spacing": {
+      "type": "object",
+      "properties": {
+        "base": { "type": "integer", "minimum": 1 },
+        "unit": { "type": "string" },
+        "scale": { "type": "array", "items": { "type": "number" } }
+      }
+    },
+    "borderRadius": {
+      "type": "object",
+      "additionalProperties": { "type": "number" }
+    },
+    "shadows": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "blur": { "type": "number" },
+          "spread": { "type": "number" },
+          "color": { "type": "string" }
+        }
+      }
+    },
+    "logos": {
+      "type": "object",
+      "properties": {
+        "primary": { "$ref": "#/$defs/logoDef" },
+        "icon": { "$ref": "#/$defs/logoDef" }
+      }
+    },
+    "voice": {
+      "type": "object",
+      "properties": {
+        "tone": { "type": "array", "items": { "type": "string" } },
+        "personality": { "type": "string" },
+        "doList": { "type": "array", "items": { "type": "string" } },
+        "dontList": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "imagery": {
+      "type": "object",
+      "properties": {
+        "style": { "type": "string" },
+        "photoDirection": { "type": "string" },
+        "illustrationStyle": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "colorDef": {
+      "type": "object",
+      "required": ["hex"],
+      "properties": {
+        "hex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{3,6}$" },
+        "name": { "type": "string" }
+      }
+    },
+    "logoDef": {
+      "type": "object",
+      "properties": {
+        "path": { "type": ["string", "null"] },
+        "description": { "type": "string" }
+      }
+    }
+  }
+}

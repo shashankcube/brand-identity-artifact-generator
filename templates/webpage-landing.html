@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{BRAND_NAME}} - [Page Title]</title>
+    <style>
+{{BRAND_CSS}}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: {{BODY_FONT}}, system-ui, sans-serif;
+    color: {{BRAND_TEXT}};
+    background: {{BRAND_BG}};
+    line-height: 1.6;
+}
+
+/* ─── Layout ─── */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 96px 0; }
+.section--alt { background: #f8f9fb; }
+
+/* ─── Navigation ─── */
+nav {
+    position: sticky;
+    top: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    z-index: 100;
+    padding: 0 24px;
+}
+
+nav .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+}
+
+.nav-brand {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: {{BRAND_PRIMARY}};
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: {{BRAND_TEXT}};
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover { color: {{BRAND_PRIMARY}}; }
+
+.nav-cta {
+    background: {{BRAND_PRIMARY}};
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.nav-cta:hover { opacity: 0.9; }
+
+/* ─── Hero ─── */
+.hero {
+    padding: 120px 0 96px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    max-width: 800px;
+    margin: 0 auto 24px;
+    letter-spacing: -0.02em;
+}
+
+.hero .hero-subtitle {
+    font-size: 1.25rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn--primary {
+    background: {{BRAND_PRIMARY}};
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn--primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.btn--secondary {
+    background: transparent;
+    color: {{BRAND_PRIMARY}};
+    border: 2px solid {{BRAND_PRIMARY}};
+}
+
+.btn--secondary:hover {
+    background: {{BRAND_PRIMARY}};
+    color: white;
+}
+
+/* ─── Features ─── */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.feature-card {
+    padding: 32px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid rgba(0,0,0,0.06);
+    transition: all 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    background: {{BRAND_PRIMARY}};
+    opacity: 0.1;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.feature-icon::after {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    background: {{BRAND_PRIMARY}};
+    border-radius: 4px;
+}
+
+.feature-card h3 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+    color: {{BRAND_TEXT}};
+}
+
+.feature-card p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ─── Stats Banner ─── */
+.stats-banner {
+    background: {{BRAND_PRIMARY}};
+    color: white;
+    padding: 64px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 2.5rem;
+    font-weight: 800;
+    font-family: {{HEADING_FONT}}, sans-serif;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-top: 4px;
+}
+
+/* ─── Testimonial ─── */
+.testimonial {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.testimonial blockquote {
+    font-size: 1.5rem;
+    font-style: italic;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 24px;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: {{BRAND_PRIMARY}};
+}
+
+.testimonial-role {
+    font-size: 0.9rem;
+    color: #999;
+}
+
+/* ─── CTA Section ─── */
+.cta-section {
+    text-align: center;
+    background: linear-gradient(135deg, {{BRAND_PRIMARY}}, {{BRAND_SECONDARY}});
+    color: white;
+    padding: 96px 0;
+}
+
+.cta-section h2 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+.cta-section p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 32px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-section .btn--primary {
+    background: white;
+    color: {{BRAND_PRIMARY}};
+}
+
+/* ─── Footer ─── */
+footer {
+    background: {{BRAND_TEXT}};
+    color: rgba(255,255,255,0.6);
+    padding: 48px 0 32px;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.footer-brand {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: white;
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+}
+
+footer a:hover { color: white; }
+
+.footer-links {
+    display: flex;
+    gap: 48px;
+}
+
+.footer-links ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.footer-links h4 {
+    color: white;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    .features-grid { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-links { flex-direction: column; gap: 24px; }
+}
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="container">
+        <a href="#" class="nav-brand">{{BRAND_NAME}}</a>
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#stats">Results</a></li>
+            <li><a href="#testimonial">Testimonials</a></li>
+            <li><a href="#cta" class="nav-cta">Get Started</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="container">
+        <h1>[Hero Headline Goes Here]</h1>
+        <p class="hero-subtitle">[Compelling subtitle that explains the value proposition in one or two sentences.]</p>
+        <div class="hero-actions">
+            <a href="#" class="btn btn--primary">[Primary CTA]</a>
+            <a href="#" class="btn btn--secondary">[Secondary CTA]</a>
+        </div>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="section section--alt" id="features">
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 16px;">
+            <h2 style="font-family: {{HEADING_FONT}}, sans-serif; font-size: 2rem; margin-bottom: 12px;">[Features Section Title]</h2>
+            <p style="color: #666; max-width: 500px; margin: 0 auto;">[Brief description of why these features matter.]</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"></div>
+                <h3>[Feature One]</h3>
+                <p>[Description of this feature and its benefit to the user.]</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"></div>
+                <h3>[Feature Two]</h3>
+                <p>[Description of this feature and its benefit to the user.]</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"></div>
+                <h3>[Feature Three]</h3>
+                <p>[Description of this feature and its benefit to the user.]</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats -->
+<section class="stats-banner" id="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div>
+                <div class="stat-value">[##]+</div>
+                <div class="stat-label">[Stat label]</div>
+            </div>
+            <div>
+                <div class="stat-value">[##%]</div>
+                <div class="stat-label">[Stat label]</div>
+            </div>
+            <div>
+                <div class="stat-value">[##x]</div>
+                <div class="stat-label">[Stat label]</div>
+            </div>
+            <div>
+                <div class="stat-value">[##]</div>
+                <div class="stat-label">[Stat label]</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonial -->
+<section class="section" id="testimonial">
+    <div class="container">
+        <div class="testimonial">
+            <blockquote>"[Customer testimonial quote goes here. Make it genuine, specific, and impactful.]"</blockquote>
+            <div class="testimonial-author">[Name]</div>
+            <div class="testimonial-role">[Title, Company]</div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="cta">
+    <h2>[Call to Action Headline]</h2>
+    <p>[Supporting text that creates urgency or reinforces the value.]</p>
+    <a href="#" class="btn btn--primary">[CTA Button Text]</a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div>
+            <div class="footer-brand">{{BRAND_NAME}}</div>
+            <p style="font-size: 0.85rem; max-width: 280px;">{{BRAND_TAGLINE}}</p>
+        </div>
+        <div class="footer-links">
+            <div>
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Docs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+{
+  "version": "1.0.0",
+  "createdAt": "2026-04-14T10:00:00Z",
+  "updatedAt": "2026-04-14T10:30:00Z",
+  "sources": [
+    {
+      "type": "text",
+      "description": "Manual brand description for Acme Corp",
+      "ingestedAt": "2026-04-14T10:00:00Z"
+    }
+  ],
+  "primitives": {
+    "brand": {
+      "name": "Acme Corp",
+      "tagline": "Building the future, one solution at a time.",
+      "description": "Acme Corp is a modern technology company focused on developer tools and enterprise automation. We believe in clean design, powerful simplicity, and tools that get out of your way."
+    },
+    "colors": {
+      "primary": { "hex": "#0066CC", "name": "Acme Blue" },
+      "secondary": { "hex": "#FF6B35", "name": "Spark Orange" },
+      "neutrals": [
+        { "hex": "#1A1A2E", "name": "Ink", "role": "text" },
+        { "hex": "#6B7280", "name": "Slate", "role": "muted" },
+        { "hex": "#F5F5F7", "name": "Cloud", "role": "background" }
+      ],
+      "accents": [
+        { "hex": "#7C3AED", "name": "Violet" }
+      ],
+      "semantic": {
+        "success": "#22C55E",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      }
+    },
+    "typography": {
+      "headingFamily": ["Inter", "sans-serif"],
+      "bodyFamily": ["Inter", "sans-serif"],
+      "monoFamily": ["JetBrains Mono", "monospace"],
+      "scale": {
+        "base": 16,
+        "ratio": 1.25,
+        "unit": "px"
+      },
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      }
+    },
+    "spacing": {
+      "base": 8,
+      "unit": "px",
+      "scale": [0, 4, 8, 12, 16, 24, 32, 48, 64, 96, 128]
+    },
+    "borderRadius": {
+      "none": 0,
+      "small": 4,
+      "medium": 8,
+      "large": 16,
+      "full": 9999
+    },
+    "shadows": {
+      "small": { "x": 0, "y": 1, "blur": 2, "spread": 0, "color": "rgba(0,0,0,0.05)" },
+      "medium": { "x": 0, "y": 4, "blur": 6, "spread": -1, "color": "rgba(0,0,0,0.1)" },
+      "large": { "x": 0, "y": 10, "blur": 15, "spread": -3, "color": "rgba(0,0,0,0.1)" }
+    },
+    "logos": {
+      "primary": { "path": null, "description": "Wordmark in Acme Blue on white background" },
+      "icon": { "path": null, "description": "Geometric 'A' icon in Acme Blue" }
+    },
+    "voice": {
+      "tone": ["professional", "approachable", "precise", "optimistic"],
+      "personality": "We speak like a knowledgeable colleague who respects your time. Technical when needed, clear always. We're confident without being arrogant, and we celebrate what builders create.",
+      "doList": [
+        "Use active voice",
+        "Be concise and direct",
+        "Lead with benefits, not features",
+        "Use specific numbers over vague claims",
+        "Write for scanning (headers, bullets, short paragraphs)"
+      ],
+      "dontList": [
+        "Use buzzwords or empty jargon",
+        "Be condescending or overly simplistic",
+        "Use passive voice unnecessarily",
+        "Make unsubstantiated claims",
+        "Write walls of text"
+      ]
+    },
+    "imagery": {
+      "style": "Clean, minimal, with purposeful use of the brand gradient. Prefer light backgrounds with bold color accents.",
+      "photoDirection": "Real people in real work environments. Natural lighting. Diverse representation. No stock-photo cliches.",
+      "illustrationStyle": "Geometric, line-based illustrations using brand colors. Simple, abstract representations of concepts. Never overly detailed."
+    }
+  },
+  "tokenFile": "./brand-tokens.tokens.json",
+  "cssFile": "./brand-variables.css",
+  "artifacts": [],
+  "refinementHistory": []
+}

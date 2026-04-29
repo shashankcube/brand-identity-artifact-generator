@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{BRAND_NAME}} - Pitch Deck</title>
+    <style>
+{{BRAND_CSS}}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+@media print {
+    .slide { page-break-after: always; }
+    body { margin: 0; }
+}
+
+body {
+    font-family: {{BODY_FONT}}, system-ui, sans-serif;
+    color: {{BRAND_TEXT}};
+    background: #f5f5f5;
+}
+
+.slide {
+    width: 960px;
+    height: 540px;
+    margin: 32px auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 64px;
+}
+
+.slide-number {
+    position: absolute;
+    bottom: 16px;
+    right: 24px;
+    font-size: 12px;
+    color: #999;
+    font-family: monospace;
+}
+
+/* ─── Slide Variants ─── */
+
+.slide--title {
+    background: {{BRAND_PRIMARY}};
+    color: white;
+    text-align: center;
+}
+
+.slide--title h1 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 1.1;
+}
+
+.slide--title .subtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.slide--title .brand-badge {
+    position: absolute;
+    top: 24px;
+    left: 32px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    opacity: 0.8;
+}
+
+.slide--section {
+    background: {{BRAND_SECONDARY}};
+    color: white;
+    text-align: center;
+}
+
+.slide--section h2 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.slide--section .section-number {
+    font-size: 5rem;
+    font-weight: 200;
+    opacity: 0.3;
+    position: absolute;
+    top: 32px;
+    right: 48px;
+}
+
+.slide--content h2 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.75rem;
+    color: {{BRAND_PRIMARY}};
+    margin-bottom: 32px;
+    font-weight: 700;
+}
+
+.slide--content .accent-bar {
+    width: 48px;
+    height: 4px;
+    background: {{BRAND_SECONDARY}};
+    border-radius: 2px;
+    margin-bottom: 24px;
+}
+
+.slide--content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.slide--content ul li {
+    padding: 10px 0;
+    padding-left: 24px;
+    position: relative;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+.slide--content ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 18px;
+    width: 8px;
+    height: 8px;
+    background: {{BRAND_PRIMARY}};
+    border-radius: 50%;
+}
+
+.slide--split {
+    flex-direction: row;
+    padding: 0;
+}
+
+.slide--split .split-left {
+    flex: 1;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.slide--split .split-right {
+    flex: 1;
+    background: {{BRAND_PRIMARY}};
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 4rem;
+    font-weight: 200;
+}
+
+.slide--split h2 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.5rem;
+    color: {{BRAND_PRIMARY}};
+    margin-bottom: 16px;
+}
+
+.slide--stats {
+    text-align: center;
+}
+
+.slide--stats h2 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.75rem;
+    color: {{BRAND_PRIMARY}};
+    margin-bottom: 48px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+.stat-item .stat-number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: {{BRAND_PRIMARY}};
+    font-family: {{HEADING_FONT}}, sans-serif;
+}
+
+.stat-item .stat-label {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 4px;
+}
+
+.slide--cta {
+    background: linear-gradient(135deg, {{BRAND_PRIMARY}}, {{BRAND_SECONDARY}});
+    color: white;
+    text-align: center;
+}
+
+.slide--cta h2 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    color: white;
+}
+
+.slide--cta .cta-subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 32px;
+}
+
+.slide--cta .cta-contact {
+    font-size: 1rem;
+    opacity: 0.7;
+}
+
+/* ─── Navigation ─── */
+
+.deck-nav {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    padding: 8px 16px;
+    background: rgba(0,0,0,0.8);
+    border-radius: 24px;
+    z-index: 100;
+}
+
+.deck-nav button {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 4px 12px;
+    font-size: 14px;
+    border-radius: 12px;
+}
+
+.deck-nav button:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.deck-nav .nav-info {
+    color: #999;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+}
+    </style>
+</head>
+<body>
+
+<!-- SLIDE 1: Title -->
+<div class="slide slide--title" id="slide-1">
+    <span class="brand-badge">{{BRAND_NAME}}</span>
+    <h1>[Presentation Title]</h1>
+    <p class="subtitle">[Subtitle or one-liner describing the presentation purpose]</p>
+    <span class="slide-number">01</span>
+</div>
+
+<!-- SLIDE 2: Problem/Agenda -->
+<div class="slide slide--content" id="slide-2">
+    <div class="accent-bar"></div>
+    <h2>[Agenda / The Problem]</h2>
+    <ul>
+        <li>[Key point one - describe the challenge or agenda item]</li>
+        <li>[Key point two - elaborate on the context]</li>
+        <li>[Key point three - set up the narrative]</li>
+        <li>[Key point four - transition to solution]</li>
+    </ul>
+    <span class="slide-number">02</span>
+</div>
+
+<!-- SLIDE 3: Section Break -->
+<div class="slide slide--section" id="slide-3">
+    <span class="section-number">01</span>
+    <h2>[Section Title]</h2>
+    <span class="slide-number">03</span>
+</div>
+
+<!-- SLIDE 4: Split Content -->
+<div class="slide slide--split" id="slide-4">
+    <div class="split-left">
+        <h2>[Split Slide Heading]</h2>
+        <p style="line-height: 1.6;">[Detailed content goes here. This layout works well for
+        explaining a concept alongside a visual, chart, or key metric. The right panel
+        can contain an image, icon, or large number.]</p>
+    </div>
+    <div class="split-right">
+        [Visual]
+    </div>
+    <span class="slide-number">04</span>
+</div>
+
+<!-- SLIDE 5: Key Metrics -->
+<div class="slide slide--stats" id="slide-5">
+    <h2>[Key Metrics]</h2>
+    <div class="stats-grid">
+        <div class="stat-item">
+            <div class="stat-number">[##]</div>
+            <div class="stat-label">[Metric label]</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">[##%]</div>
+            <div class="stat-label">[Metric label]</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">[$##M]</div>
+            <div class="stat-label">[Metric label]</div>
+        </div>
+    </div>
+    <span class="slide-number">05</span>
+</div>
+
+<!-- SLIDE 6: Content -->
+<div class="slide slide--content" id="slide-6">
+    <div class="accent-bar"></div>
+    <h2>[Solution / Details]</h2>
+    <ul>
+        <li>[Detail point one]</li>
+        <li>[Detail point two]</li>
+        <li>[Detail point three]</li>
+    </ul>
+    <span class="slide-number">06</span>
+</div>
+
+<!-- SLIDE 7: CTA / Thank You -->
+<div class="slide slide--cta" id="slide-7">
+    <h2>[Call to Action]</h2>
+    <p class="cta-subtitle">[Closing message or next steps]</p>
+    <p class="cta-contact">[contact@email.com] &middot; [website.com]</p>
+    <span class="slide-number">07</span>
+</div>
+
+<script>
+// Simple keyboard navigation
+document.addEventListener('keydown', (e) => {
+    const slides = document.querySelectorAll('.slide');
+    const current = Math.round(window.scrollY / window.innerHeight);
+
+    if (e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === ' ') {
+        e.preventDefault();
+        const next = Math.min(current + 1, slides.length - 1);
+        slides[next].scrollIntoView({ behavior: 'smooth' });
+    }
+    if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        const prev = Math.max(current - 1, 0);
+        slides[prev].scrollIntoView({ behavior: 'smooth' });
+    }
+});
+</script>
+
+</body>
+</html>

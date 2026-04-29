@@ -1,0 +1,9 @@
+# Brand-specific generated files (recreated by /brand ingest)
+brand-primitives.json
+brand-tokens.tokens.json
+brand-variables.css
+brand-system.json
+output/
+
+# OS
+.DS_Store

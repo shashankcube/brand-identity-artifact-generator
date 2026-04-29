@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{BRAND_NAME}} - Brochure</title>
+    <style>
+{{BRAND_CSS}}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+@media print {
+    .page { page-break-after: always; }
+    body { margin: 0; padding: 0; }
+}
+
+body {
+    font-family: {{BODY_FONT}}, system-ui, sans-serif;
+    color: {{BRAND_TEXT}};
+    background: #e5e5e5;
+    line-height: 1.6;
+}
+
+.page {
+    width: 794px;  /* A4-ish at 96dpi */
+    min-height: 1123px;
+    margin: 32px auto;
+    background: white;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+/* ─── Page 1: Cover ─── */
+.cover {
+    height: 1123px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 64px;
+    background: linear-gradient(180deg, {{BRAND_PRIMARY}} 0%, {{BRAND_PRIMARY}} 60%, white 60%);
+    position: relative;
+}
+
+.cover-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 64px;
+}
+
+.cover-top .brand-mark {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 48px;
+    opacity: 0.8;
+}
+
+.cover-top h1 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.1;
+    max-width: 500px;
+}
+
+.cover-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 40%;
+    padding: 48px 64px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cover-bottom p {
+    font-size: 1.1rem;
+    color: #555;
+    max-width: 420px;
+    margin-bottom: 24px;
+}
+
+.cover-bottom .cover-meta {
+    display: flex;
+    gap: 24px;
+    font-size: 0.85rem;
+    color: #999;
+}
+
+.cover-accent {
+    position: absolute;
+    right: -80px;
+    top: 45%;
+    width: 260px;
+    height: 260px;
+    background: {{BRAND_SECONDARY}};
+    border-radius: 50%;
+    opacity: 0.15;
+}
+
+/* ─── Page 2+: Content ─── */
+.content-page {
+    padding: 64px;
+    min-height: 1123px;
+}
+
+.content-page h2 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.75rem;
+    color: {{BRAND_PRIMARY}};
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.section-divider {
+    width: 48px;
+    height: 3px;
+    background: {{BRAND_SECONDARY}};
+    border-radius: 2px;
+    margin-bottom: 32px;
+}
+
+.content-page p {
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+/* Two-column layout */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin: 32px 0;
+}
+
+/* Highlight box */
+.highlight-box {
+    background: {{BRAND_PRIMARY}};
+    color: white;
+    padding: 32px;
+    border-radius: 12px;
+    margin: 32px 0;
+}
+
+.highlight-box h3 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.highlight-box p {
+    color: rgba(255,255,255,0.9);
+    font-size: 0.95rem;
+}
+
+/* Feature list */
+.feature-list {
+    list-style: none;
+    margin: 24px 0;
+}
+
+.feature-list li {
+    padding: 16px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    gap: 16px;
+    align-items: start;
+}
+
+.feature-list li:last-child { border-bottom: none; }
+
+.feature-bullet {
+    width: 8px;
+    height: 8px;
+    background: {{BRAND_PRIMARY}};
+    border-radius: 50%;
+    margin-top: 8px;
+    flex-shrink: 0;
+}
+
+.feature-list h4 {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 1rem;
+    color: {{BRAND_TEXT}};
+    margin-bottom: 4px;
+}
+
+.feature-list p {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 0;
+}
+
+/* Stats row */
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 32px 0;
+    text-align: center;
+}
+
+.stat-box {
+    padding: 24px;
+    background: #f8f9fb;
+    border-radius: 8px;
+}
+
+.stat-box .number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: {{BRAND_PRIMARY}};
+    font-family: {{HEADING_FONT}}, sans-serif;
+}
+
+.stat-box .label {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 4px;
+}
+
+/* Quote block */
+.quote-block {
+    border-left: 4px solid {{BRAND_SECONDARY}};
+    padding: 24px 32px;
+    margin: 32px 0;
+    background: #fafafa;
+    border-radius: 0 8px 8px 0;
+}
+
+.quote-block blockquote {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #333;
+    line-height: 1.6;
+}
+
+.quote-block cite {
+    display: block;
+    margin-top: 12px;
+    font-size: 0.85rem;
+    color: {{BRAND_PRIMARY}};
+    font-style: normal;
+    font-weight: 600;
+}
+
+/* Back cover */
+.back-cover {
+    height: 1123px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: {{BRAND_TEXT}};
+    color: white;
+    padding: 64px;
+}
+
+.back-cover .brand-mark {
+    font-family: {{HEADING_FONT}}, sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.back-cover p {
+    font-size: 1rem;
+    opacity: 0.7;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.back-cover .contact-row {
+    display: flex;
+    gap: 32px;
+    margin-top: 32px;
+    font-size: 0.9rem;
+    opacity: 0.6;
+}
+
+/* Page number */
+.page-num {
+    position: absolute;
+    bottom: 24px;
+    right: 32px;
+    font-size: 11px;
+    color: #ccc;
+    font-family: monospace;
+}
+    </style>
+</head>
+<body>
+
+<!-- PAGE 1: Cover -->
+<div class="page cover">
+    <div class="cover-top">
+        <div class="brand-mark">{{BRAND_NAME}}</div>
+        <h1>[Brochure Title Goes Here]</h1>
+    </div>
+    <div class="cover-bottom">
+        <p>[Brief introductory paragraph that captures the reader's attention and sets the context for the brochure.]</p>
+        <div class="cover-meta">
+            <span>{{GENERATED_DATE}}</span>
+            <span>{{BRAND_NAME}}</span>
+        </div>
+    </div>
+    <div class="cover-accent"></div>
+</div>
+
+<!-- PAGE 2: Overview -->
+<div class="page content-page">
+    <h2>[Section Title: Overview]</h2>
+    <div class="section-divider"></div>
+    <p>[Opening paragraph that introduces the main topic of the brochure. Set the context and explain why this matters to the reader.]</p>
+
+    <div class="two-col">
+        <div>
+            <p>[Left column content. Provide details, context, or background information that supports the main narrative.]</p>
+        </div>
+        <div>
+            <p>[Right column content. Complementary information, use cases, or additional details.]</p>
+        </div>
+    </div>
+
+    <div class="highlight-box">
+        <h3>[Key Message or Callout]</h3>
+        <p>[An important point you want to emphasize. This colored box draws attention to critical information.]</p>
+    </div>
+
+    <span class="page-num">02</span>
+</div>
+
+<!-- PAGE 3: Features -->
+<div class="page content-page">
+    <h2>[Section Title: Key Features]</h2>
+    <div class="section-divider"></div>
+
+    <ul class="feature-list">
+        <li>
+            <span class="feature-bullet"></span>
+            <div>
+                <h4>[Feature One]</h4>
+                <p>[Brief description of this feature and its key benefit.]</p>
+            </div>
+        </li>
+        <li>
+            <span class="feature-bullet"></span>
+            <div>
+                <h4>[Feature Two]</h4>
+                <p>[Brief description of this feature and its key benefit.]</p>
+            </div>
+        </li>
+        <li>
+            <span class="feature-bullet"></span>
+            <div>
+                <h4>[Feature Three]</h4>
+                <p>[Brief description of this feature and its key benefit.]</p>
+            </div>
+        </li>
+        <li>
+            <span class="feature-bullet"></span>
+            <div>
+                <h4>[Feature Four]</h4>
+                <p>[Brief description of this feature and its key benefit.]</p>
+            </div>
+        </li>
+    </ul>
+
+    <div class="stats-row">
+        <div class="stat-box">
+            <div class="number">[##]</div>
+            <div class="label">[Metric]</div>
+        </div>
+        <div class="stat-box">
+            <div class="number">[##%]</div>
+            <div class="label">[Metric]</div>
+        </div>
+        <div class="stat-box">
+            <div class="number">[##x]</div>
+            <div class="label">[Metric]</div>
+        </div>
+    </div>
+
+    <div class="quote-block">
+        <blockquote>"[Testimonial or key quote that reinforces the value proposition.]"</blockquote>
+        <cite>[Author Name], [Title]</cite>
+    </div>
+
+    <span class="page-num">03</span>
+</div>
+
+<!-- PAGE 4: Back Cover -->
+<div class="page back-cover">
+    <div class="brand-mark">{{BRAND_NAME}}</div>
+    <p>{{BRAND_TAGLINE}}</p>
+    <div class="contact-row">
+        <span>[email@company.com]</span>
+        <span>[website.com]</span>
+        <span>[+1 (555) 000-0000]</span>
+    </div>
+</div>
+
+</body>
+</html>

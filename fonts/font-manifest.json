@@ -1,0 +1,20 @@
+{
+  "ChipDisp-Regular.otf": { "family": "Chip Display", "weight": 400, "style": "normal" },
+  "ChipDisp-Italic.otf": { "family": "Chip Display", "weight": 400, "style": "italic" },
+  "ChipDisp-Semibold.otf": { "family": "Chip Display", "weight": 600, "style": "normal" },
+  "ChipDisp-SemiboldItalic.otf": { "family": "Chip Display", "weight": 600, "style": "italic" },
+  "ChipDisp-Bold.otf": { "family": "Chip Display", "weight": 700, "style": "normal" },
+  "ChipDisp-BoldItalic.otf": { "family": "Chip Display", "weight": 700, "style": "italic" },
+  "ChipDisp-Black.otf": { "family": "Chip Display", "weight": 900, "style": "normal" },
+  "ChipDisp-BlackItalic.otf": { "family": "Chip Display", "weight": 900, "style": "italic" },
+  "ChipText-Regular.otf": { "family": "Chip Text", "weight": 400, "style": "normal" },
+  "ChipText-Italic.otf": { "family": "Chip Text", "weight": 400, "style": "italic" },
+  "ChipText-Medium.otf": { "family": "Chip Text", "weight": 500, "style": "normal" },
+  "ChipText-MediumItalic.otf": { "family": "Chip Text", "weight": 500, "style": "italic" },
+  "ChipText-Semibold.otf": { "family": "Chip Text", "weight": 600, "style": "normal" },
+  "ChipText-SemiboldItalic.otf": { "family": "Chip Text", "weight": 600, "style": "italic" },
+  "ChipText-Bold.otf": { "family": "Chip Text", "weight": 700, "style": "normal" },
+  "ChipText-BoldItalic.otf": { "family": "Chip Text", "weight": 700, "style": "italic" },
+  "ChipMono-Regular.otf": { "family": "Chip Mono", "weight": 400, "style": "normal" },
+  "ChipMono-Medium.otf": { "family": "Chip Mono", "weight": 500, "style": "normal" }
+}
